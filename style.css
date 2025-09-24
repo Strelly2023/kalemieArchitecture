@@ -1,0 +1,109 @@
+
+/* Base layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Container */
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 2rem;
+    background-color: #fff;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #2c3e50;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.3rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    border-left: 4px solid #3498db;
+    padding-left: 0.5rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #2980b9;
+}
+
+h4 {
+    font-size: 1.2rem;
+    color: #34495e;
+}
+
+/* Paragraphs and lists */
+p {
+    margin: 1rem 0;
+}
+
+ul, ol {
+    margin: 1rem 0 1rem 2rem;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 0.75rem;
+    text-align: left;
+}
+
+/* Code blocks */
+pre, code {
+    background-color: #f4f4f4;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 0.5rem;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+pre {
+    margin: 1rem 0;
+}
+
+/* Diagrams and images */
+img {
+    max-width: 100%;
+    height: auto;
+    margin: 1rem 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 2rem;
+}

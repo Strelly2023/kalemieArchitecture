@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalemie Agro Poultry Management System - Documentation Summary</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #222; }
+        header { background: #2d7a3e; color: #fff; padding: 2rem 1rem 1rem 1rem; }
+        h1 { margin: 0 0 0.5rem 0; }
+        h2 { color: #2d7a3e; border-bottom: 2px solid #e0e0e0; padding-bottom: 0.2em; margin-top: 2em; }
+        h3 { color: #3b4a5a; margin-top: 1.5em; }
+        section { max-width: 900px; margin: 2rem auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #0001; padding: 2rem; }
+        table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+        th, td { border: 1px solid #d0d0d0; padding: 0.5em 0.8em; text-align: left; }
+        th { background: #e8f5e9; }
+        ul, ol { margin: 0.5em 0 0.5em 2em; }
+        .diagram { text-align: center; margin: 2em 0; }
+        .diagram img { max-width: 100%; border: 1px solid #ccc; border-radius: 6px; background: #fff; }
+        .note { background: #e8f5e9; border-left: 4px solid #2d7a3e; padding: 0.8em 1em; margin: 1em 0; border-radius: 4px; }
+        .footer { text-align: center; color: #888; font-size: 0.95em; margin: 2em 0 1em 0; }
+        @media (max-width: 700px) {
+            section { padding: 1rem; }
+            h1 { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Kalemie Agro Poultry Management System</h1>
+    <div>Comprehensive Documentation Summary</div>
+</header>
+<section>
+    <h2>1. System Overview</h2>
+    <p>
+        <strong>Kalemie Agro</strong> is a modular, extensible poultry management platform designed to streamline agricultural operations, commerce, HR, finance, analytics, and IoT integration. The system empowers farm managers, staff, and stakeholders with unified data, automation, and actionable insights.
+    </p>
+    <ul>
+        <li><strong>Founder:</strong> Djuma Kikombe (Australia/DRC)</li>
+        <li><strong>Mission:</strong> Nourish communities, empower individuals, and protect the environment for future generations.</li>
+        <li><strong>Key Features:</strong> Modular architecture, unified data layer, RBAC security, extensibility, and real-time analytics.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>2. Core Modules</h2>
+    <table>
+        <tr>
+            <th>Module</th>
+            <th>Purpose</th>
+        </tr>
+        <tr>
+            <td>Infrastructure &amp; Control</td>
+            <td>Manage farm setup: facilities, equipment, utilities, maintenance, IoT zones.</td>
+        </tr>
+        <tr>
+            <td>Operations</td>
+            <td>Daily poultry routines: feeding, watering, cleaning, health, egg/meat processing.</td>
+        </tr>
+        <tr>
+            <td>Commerce &amp; Inventory</td>
+            <td>Products, stock, orders, suppliers, customers, sales, payments.</td>
+        </tr>
+        <tr>
+            <td>HR &amp; Finance</td>
+            <td>Employees, attendance, payroll, expenses, revenue, budgets.</td>
+        </tr>
+        <tr>
+            <td>Analytics &amp; Reporting</td>
+            <td>Dashboards, KPIs, trends, compliance, management reports.</td>
+        </tr>
+        <tr>
+            <td>IoT Sensors &amp; Integration</td>
+            <td>Real-time data, alerts, automation from farm sensors.</td>
+        </tr>
+        <tr>
+            <td>Mobile App</td>
+            <td>Field task logging, alerts, schedules, offline entry.</td>
+        </tr>
+        <tr>
+            <td>Admin Console</td>
+            <td>User/role management, permissions, system settings.</td>
+        </tr>
+        <tr>
+            <td>API Layer</td>
+            <td>Secure endpoints for mobile/web apps and integrations.</td>
+        </tr>
+        <tr>
+            <td>Core System Components</td>
+            <td>Auth, RBAC, config, multilingual support, notifications.</td>
+        </tr>
+        <tr>
+            <td>Web App</td>
+            <td>Main dashboard/interface for staff and managers.</td>
+        </tr>
+        <tr>
+            <td>Public Website</td>
+            <td>Product showcase, customer engagement, online orders.</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>3. Architecture Principles</h2>
+    <ul>
+        <li><strong>Modular:</strong> Each module is independent but interoperable.</li>
+        <li><strong>Unified Data Layer:</strong> Centralized, consistent data access across modules.</li>
+        <li><strong>Extensible:</strong> Easy to add new modules or third-party integrations.</li>
+        <li><strong>Secure:</strong> Role-Based Access Control (RBAC), authentication, audit logs.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>4. App Interactions &amp; Data Flow</h2>
+    <ul>
+        <li><strong>Infrastructure &amp; Control</strong> provides housing and zoning data to <strong>Operations</strong> apps.</li>
+        <li><strong>Operations</strong> (Bird, Feeding, Water, Cleaning, Health, Egg, Processing) feed production and health data to <strong>Inventory</strong> and <strong>Sales</strong> apps.</li>
+        <li><strong>Commerce &amp; Inventory</strong> apps manage products, stock, orders, and link to <strong>Customer</strong> and <strong>Supplier</strong> profiles.</li>
+        <li><strong>OrderApp</strong> and <strong>SalesApp</strong> connect to <strong>FinanceApp</strong> for revenue tracking.</li>
+        <li><strong>EmployeeApp</strong> integrates with <strong>PayrollApp</strong> and <strong>FinanceApp</strong> for HR and salary management.</li>
+        <li><strong>Analytics &amp; Reporting</strong> aggregates data from all modules for dashboards and compliance.</li>
+        <li><strong>IoT Sensors</strong> feed real-time data to <strong>Operations</strong> and trigger automation.</li>
+        <li><strong>Mobile App</strong> and <strong>Web App</strong> provide interfaces for staff, managers, and customers.</li>
+    </ul>
+    <div class="diagram">
+        <img src="app_interaction_diagram.png" alt="System Architecture Diagram">
+        <div style="font-size:0.95em; color:#666;">System Architecture Diagram</div>
+    </div>
+</section>
+
+<section>
+    <h2>5. Class Dependencies</h2>
+    <table>
+        <tr>
+            <th>Class</th>
+            <th>Depends On / Linked To</th>
+            <th>Purpose</th>
+        </tr>
+        <tr>
+            <td>Order</td>
+            <td>Customer</td>
+            <td>Links orders to customer profiles</td>
+        </tr>
+        <tr>
+            <td>OrderItem</td>
+            <td>Order, Product</td>
+            <td>Associates products with specific orders</td>
+        </tr>
+        <tr>
+            <td>CartItem</td>
+            <td>Cart, Product</td>
+            <td>Tracks products added to a customer's cart</td>
+        </tr>
+        <tr>
+            <td>SalesRecord</td>
+            <td>Order</td>
+            <td>Records completed sales from orders</td>
+        </tr>
+        <tr>
+            <td>Payment</td>
+            <td>SalesRecord</td>
+            <td>Tracks payment details for a sale</td>
+        </tr>
+        <tr>
+            <td>SupplyOrder</td>
+            <td>Supplier, Product</td>
+            <td>Manages incoming supplies from vendors</td>
+        </tr>
+        <tr>
+            <td>InventoryItem</td>
+            <td>Product</td>
+            <td>Tracks stock levels of products</td>
+        </tr>
+        <tr>
+            <td>StockMovement</td>
+            <td>Product</td>
+            <td>Logs stock changes (IN/OUT)</td>
+        </tr>
+        <tr>
+            <td>Payroll</td>
+            <td>Employee</td>
+            <td>Calculates salary for a given employee</td>
+        </tr>
+        <tr>
+            <td>Payslip</td>
+            <td>Payroll</td>
+            <td>Generates payslip for payroll period</td>
+        </tr>
+        <tr>
+            <td>Expense</td>
+            <td>Department or Payroll</td>
+            <td>Logs financial outflows</td>
+        </tr>
+        <tr>
+            <td>Revenue</td>
+            <td>Order or SalesRecord</td>
+            <td>Logs financial inflows</td>
+        </tr>
+        <tr>
+            <td>Budget</td>
+            <td>Department</td>
+            <td>Tracks allocated vs. spent amounts</td>
+        </tr>
+        <tr>
+            <td>CustomerNote</td>
+            <td>Customer</td>
+            <td>Stores notes related to customer interactions</td>
+        </tr>
+        <tr>
+            <td>Attendance</td>
+            <td>Employee</td>
+            <td>Tracks employee presence</td>
+        </tr>
+        <tr>
+            <td>TaskLog</td>
+            <td>Employee, Module</td>
+            <td>Logs tasks performed by employees</td>
+        </tr>
+        <tr>
+            <td>BirdMovement</td>
+            <td>Bird, House, Flock</td>
+            <td>Tracks bird relocation</td>
+        </tr>
+        <tr>
+            <td>VaccinationRecord</td>
+            <td>Bird, Vaccination</td>
+            <td>Logs vaccination history</td>
+        </tr>
+        <tr>
+            <td>EggBatch</td>
+            <td>House, Flock</td>
+            <td>Aggregates egg collection data</td>
+        </tr>
+        <tr>
+            <td>ProcessingBatch</td>
+            <td>Bird, HealthRecord</td>
+            <td>Links processed birds to health status</td>
+        </tr>
+    </table>
+    <div class="diagram">
+        <img src="class_dendency_diagram.png" alt="Class Dependency Diagram">
+        <div style="font-size:0.95em; color:#666;">Class Dependency Diagram</div>
+    </div>
+</section>
+
+<section>
+    <h2>6. Notes &amp; Best Practices</h2>
+    <ul>
+        <li>All models inherit from a <strong>BaseModel</strong> with UUID primary key, timestamps, and soft-delete support.</li>
+        <li>APIs are secured with JWT and RBAC middleware.</li>
+        <li>Celery tasks automate background jobs (e.g., auto-reordering, payroll, alerts).</li>
+        <li>Extensive test coverage for models, services, and business logic.</li>
+        <li>Designed for scalability, maintainability, and compliance.</li>
+    </ul>
+<section class="model-inheritance-section" id="base-model-inheritance">
+	<h2>📦 Model Inheritance Structure</h2>
+	<p>All models in the Kalemie Agro system inherit from a unified BaseModel, which combines three powerful mixins:</p>
+	<ul>
+           <li>🔑 UUIDModel – Provides a universally unique identifier (UUID) as the primary key.</li>
+	   <li>⏱️ TimeStampedModel – Automatically tracks creation and update timestamps.</li>
+	   <li>🗑️ SoftDeleteMixin – Enables soft deletion with recovery and audit capabilities.</li>
+       </ul>
+	<pre>class BaseModel(UUIDModel, TimeStampedModel, SoftDeleteMixin):
+    """
+    Abstract base model combining:
+    - UUID primary key
+    - Timestamps (created_at, updated_at)
+    - Soft delete functionality
+    """
+    class Meta:
+        abstract = True
+        ordering = ["-created_at"]
+
+    def __str__(self):
+        created = self.created_at.strftime("%Y-%m-%d %H:%M:%S") if self.created_at else "N/A"
+        return f"{str(self.id)} | Created: {created}"</pre></section>
+
+
+
+
+</pre>
+</section>
+
+</section>
+
+<section>
+
+
+	<!-- Templates Section -->
+<h2>Reusable Templates</h2>
+<h3>1. BaseModel Template</h3>
+<pre><code>from django.db import models
+from core.models.mixins.uuid_mixin import UUIDModel
+from core.models.mixins.timestamp_mixin import TimeStampedModel
+from core.models.mixins.soft_delete_mixin import SoftDeleteMixin
+
+class BaseModel(UUIDModel, TimeStampedModel, SoftDeleteMixin):
+    """
+    Abstract base model combining:
+    - UUID primary key
+    - Timestamps (created_at, updated_at)
+    - Soft delete functionality
+    """
+    class Meta:
+        abstract = True
+        ordering = ["-created_at"]
+
+    def __str__(self):
+        created = self.created_at.strftime("%Y-%m-%d %H:%M:%S") if self.created_at else "N/A"
+        return f"{str(self.id)} | Created: {created}"
+</code></pre>
+
+
+<p><em>Kalemie Agro - Empowering Agriculture Through Innovation</em></p>
+</footer>
+<section id="basemodel-usage"><h2>📘 Example: Using BaseModel in Farm Model</h2><p>All models in the Kalemie Agro system inherit from BaseModel, which provides a UUID primary key, automatic timestamps (created_at, updated_at), and soft delete functionality. Here's how the Farm model uses it:</p><pre><code>from django.db import models
+from core.models import BaseModel
+
+class Farm(BaseModel):
+    name = models.CharField(max_length=255)
+    location = models.CharField(max_length=255)
+    owner = models.ForeignKey('accounts.User', on_delete=models.CASCADE)
+
+    class Meta:
+        verbose_name = "Farm"
+        verbose_name_plural = "Farms"
+</code></pre><p>By inheriting from BaseModel, the Farm model automatically gains a UUID as its primary key, timestamp fields for creation and updates, and soft deletion capabilities. This ensures consistency, auditability, and safer data management across all apps.</p></section>
+
+
+<h3>2. ViewSet Template with RBAC</h3>
+<pre><code>from rest_framework import viewsets, status
+from rest_framework.response import Response
+from .models import ExampleModel
+from .serializers import ExampleSerializer
+from .services import ExampleService
+from accounts.rbac.drf_decorator import permission_required
+
+class ExampleViewSet(viewsets.ViewSet):
+    """
+    ViewSet for CRUD operations on ExampleModel with RBAC permissions.
+    """
+
+    @permission_required('view_examplemodel')
+    def list(self, request):
+        items = ExampleModel.objects.filter(deleted_at__isnull=True)
+        serializer = ExampleSerializer(items, many=True)
+        return Response(serializer.data)
+
+    @permission_required('view_examplemodel')
+    def retrieve(self, request, pk=None):
+        item = ExampleService.get_item(pk)
+        if not item or item.deleted_at:
+            return Response({"detail": "Not found"}, status=status.HTTP_404_NOT_FOUND)
+        serializer = ExampleSerializer(item)
+        return Response(serializer.data)
+
+    @permission_required('add_examplemodel')
+    def create(self, request):
+        serializer = ExampleSerializer(data=request.data)
+        if serializer.is_valid():
+            item = ExampleService.create_item(**serializer.validated_data)
+            return Response(ExampleSerializer(item).data, status=status.HTTP_201_CREATED)
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+    @permission_required('change_examplemodel')
+    def update(self, request, pk=None):
+        item = ExampleService.get_item(pk)
+        if not item or item.deleted_at:
+            return Response({"detail": "Not found"}, status=status.HTTP_404_NOT_FOUND)
+        serializer = ExampleSerializer(item, data=request.data, partial=True)
+        if serializer.is_valid():
+            updated_item = serializer.save()
+            return Response(ExampleSerializer(updated_item).data)
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+    @permission_required('delete_examplemodel')
+    def destroy(self, request, pk=None):
+        success = ExampleService.delete_item(pk)
+        if success:
+            return Response(status=status.HTTP_204_NO_CONTENT)
+        return Response({"detail": "Not found"}, status=status.HTTP_404_NOT_FOUND)
+</code></pre>
+<h3>3. App Structure Template</h3>
+<pre><code>exampleapp/
+├── admin/
+│   ├── __init__.py
+│   └── example_admin.py
+├── models/
+│   ├── __init__.py
+│   └── example_model.py
+├── serializers/
+│   ├── __init__.py
+│   └── example_serializer.py
+├── views/
+│   ├── __init__.py
+│   └── example_view.py
+├── services/
+│   ├── __init__.py
+│   └── example_service.py
+├── selectors/
+│   ├── __init__.py
+│   └── example_selectors.py
+├── filters/
+│   ├── __init__.py
+│   └── example_filters.py
+├── tasks/
+│   ├── __init__.py
+│   └── example_tasks.py
+├── tests/
+│   ├── __init__.py
+│   └── test_example.py
+├── migrations/
+│   └── __init__.py
+</code></pre>
+
+
+</section>
+
+  <section class="section">
+        <h2>6. Visual Architecture</h2>
+        <p>The following diagrams illustrate the system architecture and module relationships:</p>
+        <div class="diagram">
+            <img src="system_architecture.png" alt="System Architecture">
+        </div>
+        <div class="diagram">
+            <img src="module_relationships.png" alt="Module Relationships">
+        </div>
+        <div class="diagram">
+            <img src="operations_flow.png" alt="Operations Flow">
+        </div>
+        <div class="diagram">
+            <img src="commerce_inventory_flow.png" alt="Commerce & Inventory Flow">
+        </div>
+	<div class="diagram">
+            <img src="hr_finance_flow.png" alt="HR & Finance Flow">
+        </div>
+
+    </section>
+
+	<section id="inventoryapp-details"><h2>📦 InventoryApp – Detailed Structure &amp; Responsibilities</h2><p>The InventoryApp manages all aspects of stock control, supplier interactions, and inventory alerts. Below is a breakdown of its components:</p><h3>Admin Directory</h3><ul><li>stock_admin.py – Admin interface for stock items</li><li>stock_movement_admin.py – Admin for tracking stock movements</li><li>supplier_admin.py – Admin for managing suppliers</li><li>purchase_order_admin.py – Admin for purchase orders</li><li>inventory_alert_admin.py – Admin for inventory alerts</li></ul><h3>Models Directory</h3><ul><li>stock.py – Defines stock item model</li><li>stock_movement.py – Tracks stock movement events</li><li>supplier.py – Supplier data model</li><li>purchase_order.py – Purchase order model</li><li>inventory_alert.py – Alert model for low stock or issues</li></ul><h3>Serializers Directory</h3><ul><li>stock_serializer.py – DRF serializer for stock items</li><li>stock_movement_serializer.py – Serializer for stock movements</li><li>supplier_serializer.py – Serializer for supplier data</li><li>purchase_order_serializer.py – Serializer for purchase orders</li><li>inventory_alert_serializer.py – Serializer for alerts</li></ul><h3>Views Directory</h3><ul><li>stock_view.py – API views for stock operations</li><li>stock_movement_view.py – Views for stock movement tracking</li><li>supplier_view.py – Supplier-related views</li><li>purchase_order_view.py – Views for managing purchase orders</li><li>inventory_alert_view.py – Views for alert handling</li></ul><h3>Services Directory</h3><ul><li>stock_service.py – Business logic for stock management</li><li>reorder_service.py – Handles automatic reordering</li><li>supplier_service.py – Logic for supplier operations</li><li>alert_service.py – Alert generation and handling</li></ul><h3>Selectors Directory</h3><ul><li>inventory_selectors.py – Complex querysets (e.g., stock below threshold)</li></ul><h3>Filters Directory</h3><ul><li>inventory_filters.py – DRF filters (search by product, supplier, status)</li></ul><h3>Tasks Directory</h3><ul><li>inventory_tasks.py – Celery tasks (auto reordering, alerts)</li></ul><h3>Utils Directory</h3><ul><li>utils.py – Shared helpers (stock calculations, alerts)</li></ul><h3>Tests Directory</h3><ul><li>test_stock.py – Unit tests for stock model</li><li>test_stock_movement.py – Tests for stock movement logic</li><li>test_supplier.py – Supplier model tests</li><li>test_purchase_order.py – Purchase order tests</li><li>test_inventory_alert.py – Alert system tests</li><li>test_services.py – Tests for service layer</li></ul><h3>Migrations Directory</h3><ul><li>__init__.py – Migration initializer</li></ul></section>
+
+
+<div class="footer">
+    &copy; 2024 Kalemie Agro. Documentation generated by Copilot.
+</div>
+</body>
+</html>
